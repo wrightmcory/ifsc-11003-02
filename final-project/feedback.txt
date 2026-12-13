@@ -1,0 +1,24 @@
+User feedback:
+User 1: 
+Was the site easy to navigate? Yes
+Was the content readable and understandable? Yes-consider adding some faqs even if you don't have to.
+Did anything feel confusing or inaccessible? No
+Did the visual design feel consistent? Yes
+Did the site work well on mobile? Yes
+User 2:
+Was the site easy to navigate? Yes, but it was plain.  Can you do like a slideshow or something?
+Was the content readable and understandable? Yes.  Your faq page is boring though.
+Did anything feel confusing or inaccessible? No.  One of your pictures just has words next to a blank little box.
+Did the visual design feel consistent? Yes
+Did the site work well on mobile? Yes
+User 3:
+Was the site easy to navigate? Yes.
+Was the content readable and understandable? Yes.
+Did anything feel confusing or inaccessible? Not really, but your faq page has a bunch of random space under your disclaimer.
+Did the visual design feel consistent? Yes
+Did the site work well on mobile? Yes
+
+Takeaway:
+I corrected the faq spacing issue with my footer
+Double checked the js content.  Not sure what actually made this issue happen or if it was user side, but issue stopped after I redid the scripts.
+A few actual questions added so faq isn't boring, though I don't think this was actually helpful for assignment parameters.  Just wanted to be honest about feedback.
