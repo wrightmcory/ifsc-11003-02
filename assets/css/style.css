@@ -1,11 +1,49 @@
 body {
-    background-color:burlywood;
+    background-color: rgb(214, 218, 195);
+}
+
+h1 {
+    color: rgb(136, 55, 59);
+    text-align: center;
+    font-size: 2.5rem;
 }
 
 .testingcss {
-    color:brown;
+    color:rgb(136, 55, 59);
     font-weight:bold;
-    font-size:1.5rem;
+    font-size:1.2rem;
     text-transform:uppercase;
     letter-spacing:1px;
+}
+
+.listflex {
+    display:flex;
+    flex-direction:row;
+    align-items: flex-start;
+    justify-content: space-evenly;
+}
+
+.listflex ul a {
+    color: #553a3a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 3px 7px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.listflex ul a:hover {
+    background-color: #f0ede5;
+    color: #0a192f;
+    border-radius: 3px;
+}
+
+#prog-head {
+    color:darkred;
+    text-align:center;
+    font-weight: 700;
+}
+
+#thoughts-on-progressive-enhancement p {
+    text-align: center;
+    font-size: 1.25rem;
 }
